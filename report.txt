@@ -1,0 +1,35 @@
+# Elevate Labs – Task 2
+## Analyze a Phishing Email Sample
+
+### Objective
+To identify phishing indicators in a suspicious email sample.
+
+### Email Details
+- Subject: CLIENTE PRIME - BRADESCO LIVELO: Your 92,990 LIVELO points are expiring today.
+- Displayed Sender: banco.bradesco@atendimento.com.br
+- Return-Path: root@ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06
+- Sender IP: 137.184.34.4
+
+### Phishing Indicators Identified
+
+1. **Sender and Return-Path Mismatch:** The displayed sender and return-path addresses are different.
+2. **SPF Result:** `temperror` – sender authentication encountered a temporary error.
+3. **DKIM Result:** `none` – the email has no DKIM signature.
+4. **DMARC Result:** `temperror` – DMARC verification encountered a temporary error.
+5. **Authentication Failure:** The header reports `compauth=fail`.
+6. **Urgency:** The email claims that 92,990 points are expiring today, pressuring the recipient to act quickly.
+7. **Suspicious Link:** The redemption link uses a domain unrelated to the claimed bank service.
+
+### Conclusion
+The email contains multiple suspicious characteristics consistent with a phishing attempt. The sender details, authentication results, urgency, and unrelated redemption link raise concerns about its authenticity.
+
+### Safety Precautions
+- Do not click suspicious links.
+- Do not provide passwords or banking information.
+- Verify offers through the bank's official website or customer support.
+- Report suspicious emails.
+
+### Tools Used
+- Notepad
+- Saved email sample
+- Email header information
